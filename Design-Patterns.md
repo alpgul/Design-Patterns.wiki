@@ -20,6 +20,7 @@ Bu şablonların temel amacı nesne üretimini kolaylaştırma, kod değişikli�
 * [Object Pool](#)
 
 ## 2. Yapısal Tasarım Şablonları(Structural Patterns)
+Belirli bir işi yerine getirmek için çeşitli sınıfların nasıl birlikte davranışgöstereceğini belirleyen desenler.
 *  [Adapter](#)
 *  [Bridge](#)
 *  [Composit](#)
@@ -32,6 +33,7 @@ Bu şablonların temel amacı nesne üretimini kolaylaştırma, kod değişikli�
 * Pipes and Filters
 
 ## 3. Davranışsal Tasarım Şablonları(Behavioral Patterns)
+Nesnelerin birbirleri ile olan ilişkileri temel alınarak tasarlanan desenler.
 * [Chain of responsibility](Chain of responsibility)
 * [Command](Command)
 * [Interpreter](Interpreter)
